@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Eta lock
+Comment=Eta lock
+Categories=System;X-Pardus-Apps;
+Keywords=keyword;keyword;keyword;
+
+Exec=eta-lock
+Icon=eta-lock
+Terminal=false
+Type=Application
+StartupNotify=true
+X-GNOME-UsesNotifications=true
