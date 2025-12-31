@@ -4,8 +4,6 @@
   <requires lib="gtk+" version="3.24"/>
   <object class="GtkWindow" id="ui_window_main">
     <property name="can-focus">False</property>
-    <property name="window-position">center</property>
-    <property name="type-hint">notification</property>
     <child>
       <object class="GtkBox" id="ui_box_main">
         <property name="visible">True</property>
@@ -47,7 +45,6 @@
                   <object class="GtkEntry" id="ui_entry_main">
                     <property name="visible">True</property>
                     <property name="can-focus">True</property>
-                    <property name="primary-icon-tooltip-text" translatable="yes">Password:</property>
                   </object>
                   <packing>
                     <property name="expand">False</property>
